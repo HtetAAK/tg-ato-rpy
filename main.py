@@ -1,11 +1,4 @@
-import asyncio
-from telethon import TelegramClient, events
 
-# မင်းရဲ့ API Info
-api_id = 34161821
-api_hash = '3dd5383dd490e4b00011453cfd55ce8c'
-
-# arkar_session.session ဖိုင်က ဒီ Code နဲ့ အတူတူရှိနေရမယ်
 client = TelegramClient('arkar_session', api_id, api_hash)
 
 reply_message = """ကျွန်တော်က Arkar ရဲ့ AI လက်ထောက်ပါ။ 🤖
